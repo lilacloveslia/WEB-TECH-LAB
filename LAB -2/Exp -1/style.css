@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #25c5f4 0%, #8f41f5 50%, #e126f0 100%);
+  padding: 20px;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 45px 40px 35px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.login-card h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 35px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #d9d9d9;
+  padding: 8px 0;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus-within {
+  border-bottom-color: #8f41f5;
+}
+
+.input-field i {
+  color: #adadad;
+  font-size: 16px;
+  margin-right: 12px;
+}
+
+.input-field input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #333333;
+}
+
+.input-field input::placeholder {
+  color: #adadad;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 28px;
+}
+
+.forgot-password a {
+  font-size: 12px;
+  color: #666666;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #19c3f3 0%, #9b3ef5 50%, #eb25f0 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+.social-section {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.social-section p,
+.signup-section p {
+  font-size: 12px;
+  color: #666666;
+  margin-bottom: 14px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-2px);
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.twitter {
+  background-color: #1da1f2;
+}
+
+.google {
+  background-color: #ea4335;
+}
+
+.signup-section {
+  text-align: center;
+  margin-top: 55px;
+}
+
+.signup-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}

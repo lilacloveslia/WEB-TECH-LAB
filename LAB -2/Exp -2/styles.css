@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #4b798c;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 650px;
+}
+
+.signup-form {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.form-header {
+  background-color: #eff0f1;
+  border-bottom: 1px solid #cccccc;
+  padding: 18px 0;
+}
+
+.form-header h1 {
+  font-size: 28px;
+  text-align: center;
+  color: #666666;
+  font-weight: 500;
+}
+
+.form-body {
+  padding: 20px 35px;
+  color: #666666;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group .label-title {
+  color: #1bba93;
+  font-size: 15px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group .form-input {
+  font-size: 15px;
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  color: #333333;
+  border: 1px solid #d6d6d6;
+  border-radius: 4px;
+  background: #ffffff;
+  outline: none;
+}
+
+.form-group textarea.form-input {
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.horizontal-group {
+  display: flex;
+  gap: 20px;
+}
+
+.horizontal-group .left,
+.horizontal-group .right {
+  flex: 1;
+}
+
+.input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 14px;
+  color: #555555;
+  padding-top: 4px;
+}
+
+.range-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.range-group input[type='range'] {
+  flex: 1;
+}
+
+#range-label {
+  background-color: #1bba93;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.form-footer {
+  background-color: #eff0f1;
+  border-top: 1px solid #cccccc;
+  padding: 15px 35px;
+  text-align: right;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background-color: #1bba93;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #169c7b;
+}
+
+@media (max-width: 600px) {
+  .horizontal-group {
+    flex-direction: column;
+    gap: 0;
+  }
+}
